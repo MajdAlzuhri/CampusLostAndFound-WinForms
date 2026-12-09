@@ -48,15 +48,30 @@ namespace CampusLostAndFound.AdminForms
                 dgvClaims.Columns["RowNo"].HeaderText = "#";
                 dgvClaims.Columns["RowNo"].Width = 45;
 
-                // إخفاء أرقام قاعدة البيانات الحقيقية
-                dgvClaims.Columns["ClaimID"].Visible = false;
-                dgvClaims.Columns["ItemID"].Visible = false;
+                // إخفاء أرقام قاعدة البيانات الحقيقية بأمان
+                if (dgvClaims.Columns.Contains("ClaimID"))
+                    dgvClaims.Columns["ClaimID"].Visible = false;
 
-                dgvClaims.Columns["ItemName"].HeaderText = "Item Name";
-                dgvClaims.Columns["ClaimantName"].HeaderText = "Claimant Name";
-                dgvClaims.Columns["Phone"].HeaderText = "Phone";
-                dgvClaims.Columns["VerificationNotes"].HeaderText = "Verification Notes";
-                dgvClaims.Columns["ClaimStatus"].HeaderText = "Status";
+                if (dgvClaims.Columns.Contains("ItemID"))
+                    dgvClaims.Columns["ItemID"].Visible = false;
+
+                if (dgvClaims.Columns.Contains("ItemName"))
+                    dgvClaims.Columns["ItemName"].HeaderText = "Item Name";
+
+                if (dgvClaims.Columns.Contains("ClaimantName"))
+                    dgvClaims.Columns["ClaimantName"].HeaderText = "Claimant Name";
+
+                if (dgvClaims.Columns.Contains("Phone"))
+                    dgvClaims.Columns["Phone"].HeaderText = "Phone";
+
+                if (dgvClaims.Columns.Contains("VerificationNotes"))
+                    dgvClaims.Columns["VerificationNotes"].HeaderText = "Verification Notes";
+
+                if (dgvClaims.Columns.Contains("Notes"))
+                    dgvClaims.Columns["Notes"].HeaderText = "Verification Notes";
+
+                if (dgvClaims.Columns.Contains("ClaimStatus"))
+                    dgvClaims.Columns["ClaimStatus"].HeaderText = "Status";
 
                 if (dgvClaims.Columns.Contains("ProcessedBy"))
                     dgvClaims.Columns["ProcessedBy"].HeaderText = "Processed By";
