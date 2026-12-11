@@ -73,6 +73,7 @@
             this.uiLabel1.Size = new System.Drawing.Size(88, 25);
             this.uiLabel1.TabIndex = 1;
             this.uiLabel1.Text = "User ID :";
+            this.uiLabel1.Visible = false;
             // 
             // lblUserID
             // 
@@ -85,6 +86,7 @@
             this.lblUserID.Size = new System.Drawing.Size(45, 25);
             this.lblUserID.TabIndex = 2;
             this.lblUserID.Text = "???";
+            this.lblUserID.Visible = false;
             // 
             // uiPanel1
             // 

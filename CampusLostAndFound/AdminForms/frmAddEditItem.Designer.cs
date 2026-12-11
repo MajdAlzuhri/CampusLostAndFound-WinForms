@@ -65,6 +65,7 @@
             this.lblItemIDText.TabIndex = 1;
             this.lblItemIDText.Text = "Item ID:";
             this.lblItemIDText.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblItemIDText.Visible = false;
             // 
             // lblItemID
             // 
@@ -78,6 +79,7 @@
             this.lblItemID.TabIndex = 2;
             this.lblItemID.Text = "???";
             this.lblItemID.TextAlign = System.Drawing.ContentAlignment.MiddleLeft;
+            this.lblItemID.Visible = false;
             // 
             // pnlCard
             // 

@@ -123,6 +123,9 @@
     </Compile>
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="AdminForms\frmAddEditClaim.resx">
+      <DependentUpon>frmAddEditClaim.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="AdminForms\frmAddEditItem.resx">
       <DependentUpon>frmAddEditItem.cs</DependentUpon>
     </EmbeddedResource>
